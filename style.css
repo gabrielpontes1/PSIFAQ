@@ -103,3 +103,18 @@ button:hover { background: var(--marinho); border-color: var(--marinho); }
 /* RODAPÉ */
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; background: var(--marinho); color: var(--claro); padding: 40px var(--margem); }
 footer h3 { font-size: 20px; line-height: 1.25; color: #fff; }
+
+
+@media (max-width: 800px) {
+    .sub { display: none; }
+    .hero { padding: 48px 6% 88px; }
+    .atalhos { grid-template-columns: 1fr; margin-top: -48px; }
+    .atalhos > * + * { border-left: 0; border-top: 1px solid var(--linha); }
+    .principal, .contato { grid-template-columns: 1fr; gap: 48px; padding-block: 48px; }
+    form { grid-template-columns: 1fr; padding: 24px; }
+    .form-acoes button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
