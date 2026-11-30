@@ -42,3 +42,13 @@ nav { display: flex; gap: 8px; }
 .search { width: min(100%, 560px); padding: 16px; font: inherit; color: var(--tinta); background: #fff; border: 2px solid #fff; border-radius: 8px; }
 .search:focus { outline: 3px solid var(--ambar); outline-offset: 2px; }
 .contagem { min-height: 24px; margin-top: 8px; font-size: 14px; color: var(--claro); }
+/* ATALHOS (faixa que cruza o fim do hero) */
+.atalhos { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin: -56px var(--margem) 0; background: #fff; border: 1px solid var(--linha); border-radius: 8px; overflow: hidden; }
+.atalhos > * { display: block; padding: 24px; color: var(--tinta); text-decoration: none; }
+.atalhos > * + * { border-left: 1px solid var(--linha); }
+.atalhos strong { display: block; font-family: var(--serif); font-size: 20px; line-height: 1.25; margin-bottom: 8px; }
+.atalhos span { font-size: 14px; color: var(--suave); line-height: 1.5; }
+.atalhos a:hover { background: var(--fundo); }
+.atalhos a:focus-visible { outline-offset: -3px; }
+.breve strong, .breve span { color: var(--suave); }
+.selo { font: 400 14px "Source Sans 3", sans-serif; color: var(--suave); margin-left: 8px; }
