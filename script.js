@@ -68,4 +68,43 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
+      // LINK ATIVO NO MENU
+
+    const links = document.querySelectorAll("nav a");
+    const secoes = Array.from(links).map(function (link) {
+        return document.querySelector(link.getAttribute("href"));
+    });
+
+    if ("IntersectionObserver" in window) {
+
+        const observador = new IntersectionObserver(function (entradas) {
+
+            entradas.forEach(function (entrada) {
+
+                if (entrada.isIntersecting) {
+
+                    links.forEach(function (link) {
+                        const ativo = link.getAttribute("href") === "#" + entrada.target.id;
+                        link.classList.toggle("ativo", ativo);
+                        if (ativo) {
+                            link.setAttribute("aria-current", "true");
+                        } else {
+                            link.removeAttribute("aria-current");
+                        }
+                    });
+
+                }
+
+            });
+
+        }, { rootMargin: "-40% 0px -55% 0px" });
+
+        secoes.forEach(function (secao) {
+            if (secao) {
+                observador.observe(secao);
+            }
+        });
+
+    }
+
 });
