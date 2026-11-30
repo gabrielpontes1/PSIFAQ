@@ -76,3 +76,7 @@ mark { background: var(--ambar); color: var(--tinta); border-radius: 4px; paddin
 .informacao .tag { color: var(--azul); }
 .notice h3 { font-size: 20px; line-height: 1.25; margin: 8px 0 4px; }
 .notice p { color: var(--suave); }
+.sugestoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; font-size: 14px; color: var(--claro); }
+.sugestoes span { margin-right: 8px; }
+.chip { min-height: 44px; padding: 0 16px; font-size: 14px; color: #fff; background: transparent; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 8px; }
+.chip:hover { background: rgba(255, 255, 255, 0.14); border-color: #fff; }

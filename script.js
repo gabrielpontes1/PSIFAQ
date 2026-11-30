@@ -60,5 +60,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
+    document.querySelectorAll(".chip").forEach(function (chip) {
+        chip.addEventListener("click", function () {
+            pesquisa.value = chip.dataset.busca;
+            pesquisa.dispatchEvent(new Event("input"));
+            document.getElementById("faq").scrollIntoView();
+        });
+    });
 
 });
