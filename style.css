@@ -1,0 +1,27 @@
+:root {
+    --tinta: #12263A;
+    --marinho: #16324A;
+    --azul: #1D6A96;
+    --fundo: #F3F5F7;
+    --linha: #DCE2E8;
+    --suave: #4B5B6B;
+    --verde: #2F7D6B;
+    --ambar: #F2C14E;
+    --claro: #C9D6E2;
+    --serif: "Source Serif 4", Georgia, serif;
+    --margem: max(6vw, calc((100vw - 1120px) / 2));
+    --motion-150: 150ms;
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { font-family: "Source Sans 3", system-ui, sans-serif; font-size: 1rem; background: var(--fundo); color: var(--tinta); line-height: 1.6; }
+h1, h2, h3, strong, summary, label, button { font-weight: 600; }
+h1, h2, h3, .logo { font-family: var(--serif); }
+a { color: var(--azul); }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+.hero :focus-visible { outline-color: #fff; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.pular { position: absolute; left: 8px; top: -64px; background: var(--tinta); color: #fff; padding: 12px 16px; border-radius: 8px; z-index: 100; }
+.pular:focus { top: 8px; }
