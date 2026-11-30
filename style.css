@@ -100,3 +100,6 @@ button:hover { background: var(--marinho); border-color: var(--marinho); }
 .btn-sec:hover { background: #fff; color: var(--marinho); }
 .status { font-size: 14px; color: var(--verde); margin-top: 12px; }
 .status:empty { display: none; }
+/* RODAPÉ */
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; background: var(--marinho); color: var(--claro); padding: 40px var(--margem); }
+footer h3 { font-size: 20px; line-height: 1.25; color: #fff; }
