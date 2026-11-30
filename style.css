@@ -52,3 +52,20 @@ nav { display: flex; gap: 8px; }
 .atalhos a:focus-visible { outline-offset: -3px; }
 .breve strong, .breve span { color: var(--suave); }
 .selo { font: 400 14px "Source Sans 3", sans-serif; color: var(--suave); margin-left: 8px; }
+/* CONTEÚDO */
+.principal { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 48px; align-items: start; padding: 72px var(--margem); }
+.section-title { font-size: 28px; line-height: 1.25; margin-bottom: 24px; }
+.painel { background: #fff; border: 1px solid var(--linha); border-radius: 8px; overflow: hidden; }
+
+/* FAQ */
+details + details { border-top: 1px solid var(--linha); }
+summary { position: relative; list-style: none; cursor: pointer; padding: 24px 64px 24px 24px; font-size: 18px; line-height: 1.5; color: var(--tinta); }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background: var(--fundo); }
+summary:focus-visible { outline-offset: -3px; }
+summary::after { content: ""; position: absolute; right: 24px; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--azul); border-bottom: 2px solid var(--azul); transform: translateY(-70%) rotate(45deg); }
+details[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
+details > p { padding: 0 24px 24px; max-width: 65ch; color: var(--suave); animation: aparecer var(--motion-150) var(--ease-out); }
+.sem-resultado { padding: 24px; color: var(--suave); }
+mark { background: var(--ambar); color: var(--tinta); border-radius: 4px; padding: 0 2px; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(-4px); } }
