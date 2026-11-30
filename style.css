@@ -69,3 +69,10 @@ details > p { padding: 0 24px 24px; max-width: 65ch; color: var(--suave); animat
 .sem-resultado { padding: 24px; color: var(--suave); }
 mark { background: var(--ambar); color: var(--tinta); border-radius: 4px; padding: 0 2px; }
 @keyframes aparecer { from { opacity: 0; transform: translateY(-4px); } }
+/* AVISOS */
+.notice { padding: 24px; }
+.notice + .notice { border-top: 1px solid var(--linha); }
+.tag { font-size: 14px; font-weight: 600; color: var(--verde); }
+.informacao .tag { color: var(--azul); }
+.notice h3 { font-size: 20px; line-height: 1.25; margin: 8px 0 4px; }
+.notice p { color: var(--suave); }
