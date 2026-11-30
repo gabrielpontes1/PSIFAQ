@@ -31,7 +31,7 @@
                 <button type="button" class="chip" data-busca="professor">Professor</button>
                 <button type="button" class="chip" data-busca="períodos">Períodos</button>
             </div>
-            
+
             <p class="contagem" id="contagem" aria-live="polite"></p>
         </section>
                 <nav class="atalhos" aria-label="Explore o PSIFAQ">
@@ -85,6 +85,45 @@
                 </div>
             </aside>
         </div>
+
+        <section class="faixa" id="contatos" aria-labelledby="t-contatos">
+            <div class="contato">
+                <div>
+                    <h2 class="section-title" id="t-contatos">Fale com seu professor</h2>
+                    <p class="descricao">Preencha os dados ao lado. Ao enviar, abrimos o seu aplicativo de e-mail com o texto pronto.</p>
+                    <p class="aviso-privacidade">Não envie informações clínicas, relatos de pacientes ou outros dados pessoais sensíveis.</p>
+                </div>
+
+                <form id="formContato">
+                    <div class="campo full"><label for="nome">Nome completo</label>
+                        <input type="text" id="nome" required autocomplete="name"></div>
+                    <div class="campo"><label for="email">Seu e-mail</label>
+                        <input type="email" id="email" required autocomplete="email"></div>
+                    <div class="campo"><label for="periodo">Período</label>
+                        <select id="periodo" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option>1º período</option><option>2º período</option><option>3º período</option>
+                            <option>4º período</option><option>5º período</option><option>6º período</option>
+                            <option>7º período</option><option>8º período</option><option>9º período</option>
+                            <option>10º período</option>
+                        </select></div>
+                    <div class="campo full"><label for="professor">E-mail do professor</label>
+                        <input type="email" id="professor" placeholder="professor@exemplo.com" required></div>
+                    <div class="campo"><label for="disciplina">Disciplina</label>
+                        <input type="text" id="disciplina" required></div>
+                    <div class="campo"><label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" required></div>
+                    <div class="campo full"><label for="mensagem">Sua dúvida</label>
+                        <textarea id="mensagem" required maxlength="1500"></textarea>
+                        <p class="contador" id="contador">0 / 1500</p></div>
+                    <div class="form-acoes full">
+                        <button type="submit">Preparar e-mail</button>
+                        <button type="button" class="btn-sec" id="copiar">Copiar mensagem</button>
+                    </div>
+                    <p class="status full" id="status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
     </main>
     <script src="script.js"></script>
 </body>
